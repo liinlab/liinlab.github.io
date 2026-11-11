@@ -125,3 +125,5 @@ header{flex-wrap:wrap;row-gap:20px}nav{font-size:11px;gap:12px}
 .commission-heading{display:flex;align-items:baseline;gap:24px;margin-bottom:36px}.commission-heading h2{font-size:clamp(36px,5vw,68px);letter-spacing:-.05em;margin:0}.commission-heading p{color:#666;margin:0;font-size:14px}
 .experiment-card h3{font-size:clamp(25px,2.7vw,39px);line-height:1.15;letter-spacing:-.04em;margin:8px 0 12px}
 @media(max-width:600px){.commissioned-work{padding-top:32px;padding-bottom:44px}.commission-heading{display:block}.commission-heading p{margin-top:12px}.experiment-card h3{font-size:clamp(23px,6vw,29px)}}
+
+.visual-traction{background:#111}.visual-traction img{object-fit:contain;padding:18px}
