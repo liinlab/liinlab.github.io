@@ -130,3 +130,22 @@ header{flex-wrap:wrap;row-gap:20px}nav{font-size:11px;gap:12px}
 
 /* Actual prototype cover; preserve the complete image on the detail page. */
 .visual-real-latte img{object-fit:cover;object-position:center 28%}
+
+/* Compact local preview: shared 960px content bounds. */
+@font-face{font-family:"Inter";src:url("assets/fonts/Inter-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--page-gutter:max(64px,5%,calc((100% - 960px)/2));--page-right:max(5%,calc((100% - 960px)/2))}
+.hero h1.hero-statement{font-family:"Inter",Arial,sans-serif;font-weight:400;font-size:clamp(48px,7.2vw,92px);letter-spacing:-.045em;line-height:1.02}
+.hero{padding-top:44px;padding-bottom:40px}.hero-description{margin-top:26px}
+.experiment-showcase{padding-top:40px}.experiment-grid{column-gap:24px;row-gap:36px}.timeline-group{padding-bottom:44px}
+.experiment-card h2,.experiment-card h3{font-size:clamp(23px,2.3vw,30px)}
+.experiment-card p{font-size:16px;line-height:1.65}
+@media(max-width:600px){.hero h1.hero-statement{font-size:clamp(36px,9.5vw,57px)}.hero{padding-top:36px;padding-bottom:32px}.experiment-grid{row-gap:32px}}
+
+/* Regular display typography and a live HTML laptop mockup. */
+.hero h1.hero-statement,.commission-heading h2,.footer-top h2{font-family:"Inter",Arial,sans-serif;font-weight:400;letter-spacing:-.045em}
+.qilu-device-scene{background:#e8e9e7;display:flex;align-items:center;justify-content:center;padding:8% 6%}
+.laptop-mockup{width:100%;position:relative;padding-bottom:3%}
+.laptop-screen{width:88%;margin:auto;background:#191b1c;border:6px solid #191b1c;border-bottom-width:10px;border-radius:8px 8px 3px 3px;overflow:hidden;box-shadow:0 9px 16px #0002}
+.experiment-visual .laptop-screen img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.laptop-base{height:9px;background:linear-gradient(#d4d6d8,#9b9fa3);border-radius:1px 1px 55% 55%;position:relative;box-shadow:0 10px 12px #0002}
+.laptop-base::before{content:"";position:absolute;left:42%;width:16%;height:3px;background:#95999d;border-radius:0 0 4px 4px}

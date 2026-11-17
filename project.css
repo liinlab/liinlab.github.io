@@ -21,3 +21,12 @@ header,.project-intro,footer{padding-left:var(--detail-gutter);padding-right:var
 
 .record-date{font-size:13px;color:#666;letter-spacing:.03em}.story li{margin-bottom:14px}.project-facts dd{overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Compact reading width, aligned from header through article and footer. */
+:root{--detail-gutter:max(5%,calc((100% - 787px)/2))}
+.project-content{max-width:none;padding-left:var(--detail-gutter);padding-right:var(--detail-gutter);padding-top:32px;padding-bottom:52px}
+.project-intro{padding-top:46px;padding-bottom:44px}h1{font-size:clamp(42px,6vw,76px)}
+.lead{font-size:clamp(20px,2vw,26px)}
+.story{gap:28px;padding:32px 0}.story p,.story li{font-size:16px;line-height:1.8}.story h2{font-size:22px}
+figure{margin-bottom:32px}video{max-width:100%;height:auto}
+@media(max-width:600px){.project-intro{padding-top:36px;padding-bottom:32px}.story{padding:26px 0}}
